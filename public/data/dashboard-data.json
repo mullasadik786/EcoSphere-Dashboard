@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "reportingPeriod": "Last 12 Months",
+    "totalEmissions": 4250.5,
+    "targetEmissions": 4800.0,
+    "totalOffsets": 850.0,
+    "netEmissions": 3400.5,
+    "streakDays": 14,
+    "greenEnergyPercentage": 65
+  },
+  "monthlyTrends": [
+    { "month": "Jul 2025", "energy": 210.5, "transport": 180.2, "waste": 45.0, "food": 95.3, "target": 400.0 },
+    { "month": "Aug 2025", "energy": 220.0, "transport": 195.5, "waste": 42.0, "food": 98.0, "target": 400.0 },
+    { "month": "Sep 2025", "energy": 190.2, "transport": 160.0, "waste": 40.0, "food": 90.5, "target": 400.0 },
+    { "month": "Oct 2025", "energy": 175.4, "transport": 145.2, "waste": 38.0, "food": 88.0, "target": 400.0 },
+    { "month": "Nov 2025", "energy": 160.0, "transport": 130.8, "waste": 35.0, "food": 85.0, "target": 400.0 },
+    { "month": "Dec 2025", "energy": 240.5, "transport": 220.0, "waste": 50.0, "food": 110.2, "target": 400.0 },
+    { "month": "Jan 2026", "energy": 250.0, "transport": 110.5, "waste": 48.0, "food": 105.0, "target": 400.0 },
+    { "month": "Feb 2026", "energy": 210.8, "transport": 125.4, "waste": 44.0, "food": 92.4, "target": 400.0 },
+    { "month": "Mar 2026", "energy": 180.5, "transport": 140.0, "waste": 39.0, "food": 89.0, "target": 400.0 },
+    { "month": "Apr 2026", "energy": 155.2, "transport": 150.8, "waste": 36.0, "food": 86.5, "target": 400.0 },
+    { "month": "May 2026", "energy": 140.0, "transport": 135.2, "waste": 32.0, "food": 82.0, "target": 400.0 },
+    { "month": "Jun 2026", "energy": 165.5, "transport": 120.4, "waste": 30.5, "food": 80.2, "target": 400.0 }
+  ],
+  "categoryDistribution": [
+    { "name": "Energy", "value": 2298.6, "percentage": 54.1, "color": "#3B82F6", "description": "Electricity & heating carbon emissions" },
+    { "name": "Transport", "value": 1714.0, "percentage": 40.3, "color": "#F59E0B", "description": "Daily commute & travel carbon footprint" },
+    { "name": "Waste", "value": 473.5, "percentage": 11.1, "color": "#10B981", "description": "Landfill vs composted waste output" },
+    { "name": "Food", "value": 1101.9, "percentage": 25.9, "color": "#EF4444", "description": "Diet-related carbon footprint" }
+  ],
+  "activityLogs": [
+    {
+      "id": "act-001",
+      "date": "2026-06-15",
+      "activity": "Commute to office via electric vehicle",
+      "category": "Transport",
+      "impact": "Low",
+      "emissions": 2.4,
+      "offset": 0.0,
+      "notes": "Low emissions due to public charging using renewable source."
+    },
+    {
+      "id": "act-002",
+      "date": "2026-06-14",
+      "activity": "Left air conditioning on high for 8 hours",
+      "category": "Energy",
+      "impact": "High",
+      "emissions": 18.5,
+      "offset": 0.0,
+      "notes": "High cooling usage during heatwave."
+    },
+    {
+      "id": "act-003",
+      "date": "2026-06-12",
+      "activity": "Purchased beef and dairy weekly groceries",
+      "category": "Food",
+      "impact": "High",
+      "emissions": 22.0,
+      "offset": 0.0,
+      "notes": "Red meat has extremely high carbon footprint."
+    },
+    {
+      "id": "act-004",
+      "date": "2026-06-10",
+      "activity": "Recycled electronic waste & old hardware",
+      "category": "Waste",
+      "impact": "Low",
+      "emissions": -5.0,
+      "offset": 5.0,
+      "notes": "E-waste donation credits an emissions reduction."
+    },
+    {
+      "id": "act-005",
+      "date": "2026-06-08",
+      "activity": "Intercity round-trip flight (domestic)",
+      "category": "Transport",
+      "impact": "High",
+      "emissions": 150.0,
+      "offset": 30.0,
+      "notes": "Offset 30kg via carbon offset program."
+    },
+    {
+      "id": "act-006",
+      "date": "2026-06-05",
+      "activity": "Installed smart thermostat in living room",
+      "category": "Energy",
+      "impact": "Low",
+      "emissions": 1.2,
+      "offset": 0.0,
+      "notes": "Will reduce heating/cooling waste in long run."
+    },
+    {
+      "id": "act-007",
+      "date": "2026-06-03",
+      "activity": "Strict vegan meal plan prep",
+      "category": "Food",
+      "impact": "Low",
+      "emissions": 3.1,
+      "offset": 0.0,
+      "notes": "Saved substantial emissions relative to typical diet."
+    },
+    {
+      "id": "act-008",
+      "date": "2026-05-28",
+      "activity": "Weekly landfill garbage disposal",
+      "category": "Waste",
+      "impact": "Medium",
+      "emissions": 12.8,
+      "offset": 0.0,
+      "notes": "Standard single-use plastic and non-recyclables."
+    },
+    {
+      "id": "act-009",
+      "date": "2026-05-25",
+      "activity": "Commute to work via standard diesel train",
+      "category": "Transport",
+      "impact": "Medium",
+      "emissions": 11.2,
+      "offset": 0.0,
+      "notes": "More eco-friendly than driving solo in gas car."
+    },
+    {
+      "id": "act-010",
+      "date": "2026-05-20",
+      "activity": "Home energy audit & weather stripping done",
+      "category": "Energy",
+      "impact": "Low",
+      "emissions": 0.0,
+      "offset": 15.0,
+      "notes": "Energy efficiency improvements credited."
+    },
+    {
+      "id": "act-011",
+      "date": "2026-05-15",
+      "activity": "Backyard composting heap launched",
+      "category": "Waste",
+      "impact": "Low",
+      "emissions": 1.5,
+      "offset": 10.0,
+      "notes": "Diverting food scrap landfill methane."
+    },
+    {
+      "id": "act-012",
+      "date": "2026-05-10",
+      "activity": "Purchased imported tropical fruits out of season",
+      "category": "Food",
+      "impact": "Medium",
+      "emissions": 8.4,
+      "offset": 0.0,
+      "notes": "Emissions due to air freight and cold storage."
+    },
+    {
+      "id": "act-013",
+      "date": "2026-05-05",
+      "activity": "Roundtrip commute via diesel car",
+      "category": "Transport",
+      "impact": "High",
+      "emissions": 28.5,
+      "offset": 0.0,
+      "notes": "Solo commute over 40 miles."
+    },
+    {
+      "id": "act-014",
+      "date": "2026-04-28",
+      "activity": "Full LED bulbs replacement in home",
+      "category": "Energy",
+      "impact": "Low",
+      "emissions": 0.5,
+      "offset": 25.0,
+      "notes": "Replaced incandescent bulbs with high-efficiency LEDs."
+    },
+    {
+      "id": "act-015",
+      "date": "2026-04-20",
+      "activity": "Organic local CSA veggie box pickup",
+      "category": "Food",
+      "impact": "Low",
+      "emissions": 2.2,
+      "offset": 0.0,
+      "notes": "Minimal transportation footprint (locally sourced)."
+    }
+  ]
+}

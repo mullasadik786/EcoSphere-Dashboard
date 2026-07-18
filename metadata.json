@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Sustainability Dashboard",
+  "description": "A highly responsive, accessible, and high-performance interactive dashboard tracking carbon footprint metrics, energy consumption, transport, and waste, complete with sorting, filtering, and data visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
